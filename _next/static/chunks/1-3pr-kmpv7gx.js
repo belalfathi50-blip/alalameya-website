@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,27927,a=>{"use strict";a.s(["f",0,{social:"سوشيال ميديا",signs:"لافتات إعلانية",web:"مواقع إلكترونية",brand:"هوية ومطبوعات"}])}]);

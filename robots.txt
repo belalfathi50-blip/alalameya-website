@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://belalfathi50-blip.github.io/alalameya-website/sitemap.xml
