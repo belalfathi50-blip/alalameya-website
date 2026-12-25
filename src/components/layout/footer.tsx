@@ -23,7 +23,7 @@ export function Footer() {
         <div className="mt-12 h-[7px] bg-white" aria-hidden="true" />
         <div className="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1.2fr_1fr]">
           <div>
-            <Logo />
+            <Logo light />
             <p className="mt-5 max-w-xs text-white/80">شركة دعاية وإعلان تصمم اللافتات وتصميمات السوشيال ميديا والمواقع الإلكترونية.</p>
             <p className="mt-3 text-white/80">{site.area}، {site.city}</p>
           </div>

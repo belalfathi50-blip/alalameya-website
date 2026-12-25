@@ -1,12 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
-import logo from "@/assets/brand/logo.png";
+import logoDark from "@/assets/brand/logo-anim-dark.svg";
+import logoLight from "@/assets/brand/logo-anim-light.svg";
 import { site } from "@/data/site";
 
-export function Logo({ onClick }: { onClick?: () => void }) {
+/** الشعار المتحرك. الحركة داخل ملف SVG نفسه وتتوقف مع prefers-reduced-motion */
+export function Logo({ onClick, light = false }: { onClick?: () => void; light?: boolean }) {
   return (
     <Link href="/" onClick={onClick} aria-label={`${site.name}: الصفحة الرئيسية`} className="block shrink-0">
-      <Image src={logo} alt="" sizes="150px" quality={88} loading="eager" className="h-[50px] w-[133px] rounded-[3px] sm:h-[54px] sm:w-[143px]" />
+      <Image src={light ? logoLight : logoDark} alt="" unoptimized loading="eager" className="h-[50px] w-[113px] sm:h-[56px] sm:w-[127px]" />
     </Link>
   );
 }

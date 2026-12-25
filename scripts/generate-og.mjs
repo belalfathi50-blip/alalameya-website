@@ -7,7 +7,7 @@ import { createRequire } from "node:module";
 const { chromium } = createRequire(import.meta.url)("playwright");
 const data = async (path, type) => `data:${type};base64,${(await readFile(new URL(path, import.meta.url))).toString("base64")}`;
 
-const logo = await data("../src/assets/brand/logo-full.webp", "image/webp");
+const logo = await data("../src/assets/brand/logo-dark.svg", "image/svg+xml");
 const work = (name) => data(`../src/assets/works/${name}.webp`, "image/webp");
 const cards = [
   ["services", "خدمات التسويق والإعلان", "#f4f5f7", "#16171c", ["sign-poles", "poster-home-cam"]],
@@ -34,7 +34,7 @@ const shoot = async (name, html) => {
   await page.screenshot({ path: new URL(`../public/og/${name}.jpg`, import.meta.url).pathname, type: "jpeg", quality: 86 });
 };
 
-const cover = `<img src="${logo}" style="width:1200px;height:630px;object-fit:cover;object-position:50% 40%">`;
+const cover = `<div style="height:630px;display:grid;place-items:center;background:#f6f3ec"><img src="${logo}" style="width:820px"></div>`;
 await shoot("home", cover);
 await shoot("about", cover);
 for (const [name, title, bg, ink, images] of cards) {
